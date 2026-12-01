@@ -1,6 +1,6 @@
 cask "sophonz" do
-  version "0.3.23"
-  sha256 "c35e5bd849d787d246e3ac2f7803fb2239cb0560aa0b783af8099f79e338783a"
+  version "0.3.24"
+  sha256 "4032db0ff41eed7f4ebd68c38dd00e243f1a52bfa478a229ce49b13fd1eb1972"
 
   url "https://dl.sophonz.io/apps/desktop/v#{version}/sophonz-terminal-#{version}-darwin-arm64.dmg"
   name "Sophonz"
