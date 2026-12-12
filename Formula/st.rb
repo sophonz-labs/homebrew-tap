@@ -1,24 +1,24 @@
 class St < Formula
   desc "Share the terminal session you are already running"
   homepage "https://sophonz.io"
-  version "0.5.33"
+  version "0.5.34"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://dl.sophonz.io/v0.5.33/st-darwin-arm64"
-      sha256 "599ee04f55db32d8993996b8ff61048c46cc03b23c0af48b10c6c0eaecef6f73"
+      url "https://dl.sophonz.io/v0.5.34/st-darwin-arm64"
+      sha256 "8fc4e3397923f317f75cc562e35dc5d8d4179851054ba821fd01b54fa0a7e08b"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://dl.sophonz.io/v0.5.33/st-linux-x64"
-      sha256 "aed04e59efd9e25a57628023d688fac62181ec27964bd2f10f03acb6c5b348fd"
+      url "https://dl.sophonz.io/v0.5.34/st-linux-x64"
+      sha256 "b3aee9fc46c8d3abfdcc082889d9110c674906de3c63f88d0ace607739898f8c"
     end
     on_arm do
-      url "https://dl.sophonz.io/v0.5.33/st-linux-arm64"
-      sha256 "9168e6a2d2532c855da388fb9f09562db1f60834bfc510d2af3922032cfd4e9d"
+      url "https://dl.sophonz.io/v0.5.34/st-linux-arm64"
+      sha256 "cf5d53d3540e2bcd364e31bd07362cce6bd18b2044bf15e0d0af61465b81b545"
     end
   end
 
